@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>EnchèresLive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>🔨 EnchèresLive</h1>
+    <p>Enchères en temps réel — RMI + JMS + TCP</p>
+</header>
+
+<main>
+    <!-- Formulaire de création de lot -->
+    <section class="card">
+        <h2>Créer un lot</h2>
+        <form id="form-creer">
+            <input type="text" id="nom" placeholder="Nom du lot" required>
+            <input type="number" id="prixDepart" placeholder="Prix de départ (DT)" step="0.5" min="0" required>
+            <input type="number" id="duree" placeholder="Durée (secondes)" min="5" value="60" required>
+            <button type="submit">Créer</button>
+        </form>
+    </section>
+
+    <!-- Liste des lots -->
+    <section class="card">
+        <h2>Lots ouverts</h2>
+        <div id="lots"></div>
+    </section>
+
+    <!-- Flux d'événements -->
+    <section class="card">
+        <h2>Événements (JMS + TCP)</h2>
+        <ul id="events"></ul>
+    </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

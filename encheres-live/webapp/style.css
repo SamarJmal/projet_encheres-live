@@ -1,0 +1,75 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    min-height: 100vh;
+}
+header {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: linear-gradient(135deg, #1e293b, #334155);
+}
+header h1 { font-size: 2rem; }
+header p { color: #94a3b8; margin-top: .5rem; }
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    display: grid;
+    gap: 1.5rem;
+}
+.card {
+    background: #1e293b;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,.3);
+}
+.card h2 { margin-bottom: 1rem; font-size: 1.2rem; color: #38bdf8; }
+form { display: flex; gap: .5rem; flex-wrap: wrap; }
+input {
+    flex: 1;
+    min-width: 120px;
+    padding: .6rem;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    background: #0f172a;
+    color: #e2e8f0;
+}
+button {
+    padding: .6rem 1.2rem;
+    border: none;
+    border-radius: 8px;
+    background: #38bdf8;
+    color: #0f172a;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .2s;
+}
+button:hover { background: #0ea5e9; }
+button.encherir { background: #22c55e; }
+button.encherir:hover { background: #16a34a; }
+.lot {
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: .8rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.lot-info strong { color: #fbbf24; font-size: 1.1rem; }
+.lot-info small { color: #94a3b8; display: block; margin-top: .2rem; }
+.lot-actions { display: flex; gap: .5rem; }
+.lot-actions input { width: 100px; flex: none; }
+#events { list-style: none; max-height: 250px; overflow-y: auto; }
+#events li {
+    padding: .5rem;
+    border-bottom: 1px solid #334155;
+    font-size: .9rem;
+    color: #cbd5e1;
+}
+#events li .tag { font-weight: bold; color: #38bdf8; margin-right: .5rem; }
+.vide { color: #64748b; font-style: italic; }
